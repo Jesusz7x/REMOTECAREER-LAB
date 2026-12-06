@@ -2,6 +2,13 @@
 
 A lightweight workspace of documented Python, SQLite, and static web projects. All examples use synthetic data. No user application records, resumes, personal search notes, secrets, databases, or local machine audit are included in this public snapshot.
 
+## Related repositories / Repositorios relacionados
+
+- [Jacobo Digital Lab](https://github.com/Jesusz7x/jacobo-remote-portfolio) · Portfolio, technical case studies and browser demos.
+- [Python Office Tools](https://github.com/Jesusz7x/python-office-tools) · Standalone CSV and office automation utilities also represented in this workspace.
+- [StockPilot](https://github.com/Jesusz7x/stockpilot) · Standalone SQLite inventory ledger. This workspace includes an inventory module under `projects/05-inventory-system`.
+- [HealthOps Intelligence](https://github.com/Jesusz7x/healthops-intelligence) · Separate operations dashboard with a local API and SQLite.
+
 ## Requirements
 
 Python 3.10+, Node.js 18+ for the dashboard test, Git, and a modern browser. Python components use the standard library.
